@@ -4,8 +4,10 @@ description: >-
   Use when reviewing product, app, SaaS, or storefront UI; hunting interface
   inspiration from X design feeds; critiquing motion, micro-interactions,
   states, or layout shift; reviewing website, landing page, one-page, or SaaS
-  marketing page UI; or turning UI screenshots and inspiration-feed posts into
-  implementable specs. Not for brand strategy or general marketing copy.
+  marketing page UI; turning UI screenshots and inspiration-feed posts into
+  implementable specs; or applying a colour formula or palette to UI, posters
+  or game visuals (see the Colour lens). Not for brand strategy or general
+  marketing copy.
 ---
 # UI Inspiration Craft
 
@@ -44,6 +46,48 @@ A composite method distilled from public X accounts that share UI daily, plus a 
 10. **大奖构图要过性能和移动端。** WebGL/3D/大图 hero、scroll-jacking、自定义光标：写明移动端降级、`prefers-reduced-motion`、首屏加载预算；没有降级方案就不进规格。
 11. **Museum = history only。** 复古网页互动高来自怀旧，不是现代可用性证据；只用来讲演变或做风格梗。
 12. **Image-to-code 先定目标图。** 参考 MengTo 的做法：先选定一张 polished 目标图当 brief，再截图对比、用大白话指出偏差迭代；同时守住基础规则（最小字号、section 间距、不过度拥挤）。
+
+## Colour lens（Style Wars 色彩公式）
+
+从 Disney+《Style Wars》（스타일 워즈）选手造型提炼的 7 个色彩公式，2026-12-10 并入。每个公式都溯源到一套有公开记录的造型；逐套完整调色记录在 `references/style-wars-palettes.md`。**诚实规则（硬约束）：来源没记录的颜色就是没记录——绝不推测补齐、绝不把自选的设计取色说成节目原色；引用某套造型的颜色前先查 palettes 文件，文件里标「未记录」的，在产出里标注为设计自选。源文件只以颜色名记录（如品红、亮黄、荧光绿），没有 hex；需要 hex 时按颜色名取色并注明是设计取色。**
+
+### 先选公式，再动手
+
+- 任何配色任务先选定一个公式，并先说清选了哪个、来自哪套造型，再开始应用。
+- 需要一个 hero 时刻（hero section、结算页、海报、单件 statement 单品）：Formula 1 或 2。
+- 底子是深色/黑色、要丰富但不加新色相（暗色 UI、正装、怕显平的全黑造型）：Formula 4。
+- 撞色本身就是目的（节庆造型、多词族游戏棋盘、要喊出来的封面）：Formula 3 或 5。
+- 柔和甜系单色堆叠：Formula 6；牛仔分层街头感：Formula 7。
+
+### 七个公式
+
+1. **Formula 1 — One Colour Speaks（一色说话）。** 一个饱和色扛起全场，其余全黑，只留一处小金属点缀。来源：Quiet Chic — 品红缎面长大衣 + 全黑打底 + 银色链条腰带。
+2. **Formula 2 — One Hot Piece on a Quiet Base（黑灰打底 + 一件高饱和）。** 黑灰底保持沉默，一件高饱和单品是唯一焦点。来源：亮黄短皮衣 + 黑蕾丝吊带/黑靴/黑帽 + 灰长牛仔裙。
+3. **Formula 3 — Three Primaries Together（三原色同框）。** 荧光绿、红、蓝同场全饱和，没有中性色调解。来源：Absolute Color Sense — 荧光绿连衣裙 + 红阔腿裤 + 蓝流苏外套。
+4. **Formula 4 — All Black Plus One Metal（全黑 + 一种金属色）。** 全黑靠质感、光泽、廓形分层，配饰只出现一种金属色。来源：Concept Goth（黑蕾丝/束身 + 银配饰）；银色团队造型（金属银垂坠裙 + 黑尖肩外套）。
+5. **Formula 5 — Black and White Clash Plus One Colour（黑白对撞 + 一处彩色）。** 严格黑白底对撞，再用一处彩色细节打破。来源：白泡泡袖衬衫 + 黑束身腰封/黑裙 + 彩色丝袜（丝袜具体颜色来源未记录）。
+6. **Formula 6 — One Hue, Every Shade（同色系全梯度）。** 一个色相用不同深浅和材质堆满全身。来源：Pinkie Pie — 粉纱裙 + 粉彩小马印花卫衣 + 图案丝袜 + 粉高筒系带靴，全粉/粉彩堆叠。
+7. **Formula 7 — Denim Layers Plus One Accent（牛仔分层 + 一处点缀）。** 蓝牛仔多层叠穿，点缀色或在蓝色系内重复、或只打破一次。来源：Grunge-nius — 分层蓝牛仔叠穿；黑超大西装 + 宽腿牛仔 + 蓝 AVE 帽 + 浅色铆钉包；黑皮衣 + 迷彩裤。
+
+### 用到 UI 和游戏
+
+- Formula 1 → 屏幕层级：每屏只给最重要的元素一个饱和 hero 色，其余留在深色/中性底上，金属色只留给小奖励和徽章。
+- Formula 4 → 暗色主题：层级靠质感、边框、光泽拉开，不靠加新色相；一种金属色（如银或琥珀）专管进度与收集物。
+- Formula 3 → 多家族游戏棋盘：每个家族一个全饱和独立色、权重相等；棋盘框和背景保持中性，撞色才读得出是能量而不是噪声。
+- Formula 6 → 主题分区/活动：一个色相用多梯度贯穿整个 section，相邻 section 用各自的公式，分区像不同的房间。
+- 对比度红线：饱和 hero 色只扛大形状和标题，绝不扛忙背景上的小号正文。
+
+### 用到穿搭
+
+- 先搭底（黑、灰、白或牛仔），最后加公式的焦点件，然后停手。除 Formula 3 外，第二个焦点件会毁掉任何公式。
+- 点缀色最多重复两次：一大一小，如大衣 + 腰带、夹克 + 帽子。
+- 香港夏天只换材质不换公式：缎面长大衣 → 薄长开衫或敞穿长衬衫；皮草 → 短款仿皮草马甲；皮衣 → 轻薄短夹克。
+- 本用户默认长裤优先于裙，除非她另行指定；换单品类型时颜色角色不变。
+
+### 用完自查
+
+- 对着所选公式出声核对：说出 hero 色、底色、点缀色分别是什么；不属于任何一个角色的元素删掉。
+- 凡声称是节目原色的，逐项对 `references/style-wars-palettes.md`；文件标未记录的，标明是设计自选。
 
 ## 启发式
 
